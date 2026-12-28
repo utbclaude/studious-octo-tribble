@@ -1,0 +1,21 @@
+{"skill": "f578aba9.9ef86114", "harness": "1.1", 
+  "name": "Boro Matchday",
+  "prompt": "I want a widget tracking Middlesbrough FC, results, form, fixtures coming up... you know the deal. Maybe news articles",
+  "look": {
+    "level": 3,
+    "style": "White chest band",
+    "idea": "Who Boro play next and how they are doing",
+    "hero": "The next match on the white band",
+    "archetype": "headline",
+    "palette": "Boro red, white band, dark ink",
+    "type": "default"
+  },
+  "hosts": ["site.api.espn.com", "feeds.bbci.co.uk"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ]
+}

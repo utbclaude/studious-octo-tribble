@@ -1,0 +1,59 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "Middlesbrough FC: next fixture (opponent, home or away, day and time), latest results with scores, form of the last matches as W/D/L, coming fixtures, league position, news headlines",
+  "asked": "",
+  "theme": true,
+  "build": "news",
+  "things": ["red shirt with one white chest band", "Transporter Bridge with its gondola", "stadium scoreboard", "league table ladder", "pitch markings", "matchday ticket stub"],
+  "ideas": [
+    {
+      "name": "White chest band",
+      "body": "a flat red ground with one white band from edge to edge, as on the home shirt",
+      "holds": "the band holds the next match (or the live score); form letters and the league place stand on the red",
+      "detail": "no crest, no sponsor, no collar or sleeves",
+      "own": true,
+      "ground": "#C8102E, #FFFFFF, #1A1A1A, dark twin #7A0A1C with band #F4F4F4",
+      "type": "default",
+      "rows": "white on red: opponent, then competition and day; the score or time at the right",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Bridge gondola",
+      "body": "the flat blue truss of the Transporter Bridge over a dark river line",
+      "holds": "the gondola hangs at the league place between 24th and 1st",
+      "detail": "no cables, no sky, no scenery",
+      "own": true,
+      "ground": "#E6EEF5, #1F5FA8, #14263A, dark twin #0E1B2A",
+      "type": "default",
+      "rows": "ink on pale blue, date first, opponent after",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Ground scoreboard",
+      "body": "a black board with two rows of big flat number tiles",
+      "holds": "the tiles hold the last score, the line under them the next match",
+      "detail": "no bulbs, no glow, no frame",
+      "own": false,
+      "ground": "#101214, #F7F7F7, #E4002B, dark twin #101214",
+      "type": "rounded",
+      "rows": "white on black with the score in tiles",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Quiet match card",
+      "body": "a white card with ink and gray text and one red",
+      "holds": "form as five bars, up for a win and down for a loss, over the fixture list",
+      "detail": "no motif at all",
+      "own": false,
+      "ground": "#FFFFFF, #1C1C1E, #6B6B70, #C8102E, dark twin #1C1C1E",
+      "type": "default",
+      "rows": "ink on white, gray meta line, score at the right",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
